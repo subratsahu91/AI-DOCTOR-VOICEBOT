@@ -1,0 +1,6 @@
+node_modules/
+flagged
+venv/
+_pycache_/
+.env
+*.log
